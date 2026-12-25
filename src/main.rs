@@ -69,7 +69,7 @@ fn main() {
                 window_bounds: Some(WindowBounds::Windowed(bounds)),
                 window_min_size: Some(size(px(560.), px(420.))),
                 titlebar: Some(TitlebarOptions {
-                    title: Some("hactool".into()),
+                    title: Some("Geek Hactool GUI".into()),
                     ..Default::default()
                 }),
                 ..Default::default()
