@@ -2,8 +2,8 @@
 name = "hactool-gui"
 version = "0.3.0"
 edition = "2024"
-description = "A desktop frontend for hactool"
-repository = "https://github.com/capibawa/hactool-gui"
+description = "Geek Hactool GUI - Chinese customized hactool desktop frontend"
+repository = "https://github.com/GeekGeniusSheldon/hactool-gui"
 license = "MIT OR Apache-2.0"
 readme = "README.md"
 keywords = ["hactool", "switch", "gui", "gpui"]
